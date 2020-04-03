@@ -46,35 +46,3 @@ La geo-localización de casos y usuarios específicos (atendiendo a la informaci
 El sistema permite mostrar información de los diferentes tipos de indicadores sobre diversos formatos: mapa, gráficas de diversa variedad, etc. Las múltiples combinaciones que se pueden establecer para obtener información sobre áreas geográficas concretas, dota al sistema de una capacidad importante para seguir la evolución de la epidemia.
 
 La visualización de las zonas de riesgo constituye uno de los activos más relevantes de esta funcionalidad, puesto que permite mantener a los usuarios de la organización informados sobre cuáles son las áreas donde se ha registrado un mayor número de contagios.
-
-
-
-
-
-
-
-
-El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-evaluación para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
-
-1. Sintomatología del usuario.
-2. Presenta factores de riesgo.
-3. Ha convivido con otras personas ya contagiadas.
-4. Ha visitado zonas de alto riesgo.
-
-El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
-
-## Información sobre el COVID-19
-
-La app móvi incorpora documentación para asesorar a los usuarios en materia de prevención y protocolos de actuación en referencia a diversos escenarios relacionados con la enfermedad:
-
-- Datos de referencia del COVID-19.
-- Prevención del contagio.
-- Actitudes durante la realización de viajes.
-- Conductas sociales.
-- Factores de riesgo.
-- Embarazo.
-- Acondicionamiento del lugar de trabajo.
-- Uso de mascarillas.
-- Mitos sobre el COVID-19.
-
-Este material forma parte de las recomendaciones publicadas por la OPS (Organización Panamericana de Salud), como institución vinculada a la OMS (Organización Mundial de la Salud).
