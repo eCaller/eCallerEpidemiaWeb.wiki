@@ -21,7 +21,7 @@ Desde la aplicación web se facilitará información al usuario para que se some
 Los resultados de las pruebas y el seguimiento del proceso de contagio serán registrados de forma manual en la herramienta tras realizarse un seguimiento del estado de salud del usuario.
 
 La gestión de un caso pasará por diversos estados, atendiendo al grado de evolución de los cuidados brindados al usuario:
-- Pendiente de ontactar con el usuario (a la espera de la cita).
+- Pendiente de contactar con el usuario (a la espera de la cita).
 - Pendiente de realización del test clínico (una vez establecida la cita).
 - Pendiente de evolución (una vez realizado el test clínico y resultar positivo).
 
