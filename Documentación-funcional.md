@@ -8,11 +8,9 @@
 
 ## Descripción general
 
-Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de la app móvil para conocer si es o no un potencial portador de la enfermedad. Para ello, el usuario sólo tendrá que descargar, instalar y hacer uso de la app móvil en su dispositivo.
+La aplicación web es una herramienta utilizada por miembros de la organización sanitaria para centralizar la recolección de los casos sospechosos notificados por los ciudadanos, realizar un seguimiento de los casos individuales, y monitorizar la magnitud y el grado de evolución de los brotes epidémicos.
 
-El diseño de los formularios adopta un estilo minimalista con objeto de que el tiempo de uso de la aplicación se reduzca a escasos minutos.
-
-## Auto-evaluación
+## Recepción de casos
 
 El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-evaluación para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
 
