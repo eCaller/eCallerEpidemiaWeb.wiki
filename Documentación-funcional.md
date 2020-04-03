@@ -30,6 +30,22 @@ La gestión de un caso pasará por diversos estados, atendiendo al grado de evol
 Desde la aplicación web se permite el diseño de los protocolos de triage que se utilizan en la app móvil.
 El sistema permite la creación de nuevas versiones de los protocolos de triage y su actualización en la app móvil de los usuarios. Esto permite desarrollar protocolos de detección cada vez más eficaces con el propósito de incrementar el nivel de certeza en la detección de casos positivos.
 
+## Monitorización de la epidemia
+
+El sistema dota a la organización sanitaria de los elementos necesarios para conocer el nivel de evolución de los brotes epidemiológicos por áreas geográficas, facilitando la identificación de zonas de riesgo (áreas donde se ha detectado una mayor concentración de personas que han contraído la enfermedad).
+
+Para la representación geográfica de la información se utiliza Google Maps. La cuantificación y cualificación de los casos por áreas se refleja en el mapa mediante un conjunto de indicadores:
+- Número de usuarios sospechosos, confirmados, recuperados, activos y decesos confirmados.
+- Porcentuales de crecimiento y decrecimiento escalados por áreas geográficas.
+- Zonas de mayor riesgo.
+
+Estos indicadores pueden ser representados sobre las áreas seleccionadas en el mapa, o bien, visualizados en gráficas a través de diferentes tipologías.
+
+La geo-localización de casos y usuarios específicos (atendiendo a la información suministrada desde la app móvil), así como la visualización de sus correspondientes estados constituye otra de las principales funcionalidades suministradas por la aplicación web.
+
+El sistema permite mostrar información de los diferentes tipos de indicadores sobre diversos formatos: mapa, gráficas de diversa variedad, etc. Las múltiples combinaciones que se pueden establecer para obtener información sobre áreas geográficas concretas, dota al sistema de una capacidad importante para seguir la evolución de la epidemia.
+
+La visualización de las zonas de riesgo constituye uno de los activos más relevantes de esta funcionalidad, puesto que permite mantener a los usuarios de la organización informados sobre cuáles son las áreas donde se ha registrado un mayor número de contagios.
 
 
 
