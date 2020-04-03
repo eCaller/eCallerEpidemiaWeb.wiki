@@ -12,7 +12,7 @@ La aplicación web es una herramienta utilizada por miembros de la organización
 
 ## Recepción de casos
 
-Todos los datos enviados desde la app móvil se almacenan y visualizan en los distintos componentes de la aplicación web, permitiendo iniciar tanto las actuaciones necesarias para el seguimiento individual del estado de salud de los usuarios, como el conocimiento gradual de la evolución de los distintos brotes epidemiológicos.
+Todos los datos enviados desde la app móvil se almacenan y visualizan en la aplicación web, permitiendo iniciar tanto las actuaciones necesarias para el seguimiento individual del estado de salud de los usuarios, como el conocimiento gradual de la evolución de los distintos brotes epidemiológicos.
 
 
 
