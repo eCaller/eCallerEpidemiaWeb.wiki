@@ -43,6 +43,9 @@ Estos indicadores pueden ser representados sobre las áreas seleccionadas en el 
 
 La geo-localización de casos y usuarios específicos (atendiendo a la información suministrada desde la app móvil), así como la visualización de sus correspondientes estados constituye otra de las principales funcionalidades suministradas por la aplicación web.
 
-El sistema permite mostrar información de los diferentes tipos de indicadores sobre diversos formatos: mapa, gráficas de diversa variedad, etc. Las múltiples combinaciones que se pueden establecer para obtener información sobre áreas geográficas concretas, dota al sistema de una capacidad importante para seguir la evolución de la epidemia.
+El sistema permite mostrar información de los diferentes tipos de indicadores sobre diversos formatos: mapa, gráficas de diversa variedad, etc.
+![monitorizacion_1](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/sie_1.png)
+
+Las múltiples combinaciones que se pueden establecer para obtener información sobre áreas geográficas concretas, dota al sistema de una capacidad importante para seguir la evolución de la epidemia.
 
 La visualización de las zonas de riesgo constituye uno de los activos más relevantes de esta funcionalidad, puesto que permite mantener a los usuarios de la organización informados sobre cuáles son las áreas donde se ha registrado un mayor número de contagios.
