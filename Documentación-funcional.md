@@ -1,8 +1,10 @@
 ## Indice
 
 1. [Descripción general](documentación-funcional#descripción-general)
-2. [Auto-evaluación](documentación-funcional#auto-evaluación)
-3. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
+2. [Recepción de casos](documentación-funcional#recepción-de-casos)
+3. [Seguimiento de casos](documentación-funcional#seguimiento-de-casos)
+4. [Diseño del triage](documentación-funcional#diseno-triage)
+5. [Monitorización de la epidemia](documentación-funcional#monitorización-epidemia)
 
 ## Descripción general
 
