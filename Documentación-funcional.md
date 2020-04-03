@@ -25,6 +25,16 @@ La gestión de un caso pasará por diversos estados, atendiendo al grado de evol
 - Pendiente de realización del test clínico (una vez establecida la cita).
 - Pendiente de evolución (una vez realizado el test clínico y resultar positivo).
 
+## Diseño del triage
+
+Desde la aplicación web se permite el diseño de los protocolos de triage que se utilizan en la app móvil.
+El sistema permite la creación de nuevas versiones de los protocolos de triage y su actualización en la app móvil de los usuarios. Esto permite desarrollar protocolos de detección cada vez más eficaces con el propósito de incrementar el nivel de certeza en la detección de casos positivos.
+
+
+
+
+
+
 
 
 
