@@ -1,6 +1,6 @@
 ## Indice
 
-[01. Descripción general](documentación-funcional#01.-descripción-general)
+[01 Descripción general](documentación-funcional#01-descripción-general)
 
 [2. Recepción de casos](documentación-funcional#2.-recepción-de-casos)
 
