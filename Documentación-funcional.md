@@ -30,9 +30,9 @@ Los registros mostrados en el listado están compuestos por los siguientes campo
 Este último campo adopta una serie de valores en función de la evolución del caso. En particular:
 
 * **Pendiente de cita**. Es el estado actual del caso cuando se registra en la aplicación móvil. Todo caso registrado en el sistema debe ser gestionado rápidamente con el propósito de buscar una cita al usuario para la realización del test clínico de detección de la enfermedad.
-* Pendiente del test clínico. Cuando el personal de la organización sanitaria encuentra una fecha y hora disponibles (cita) para la realización del test clínico de detección de la enfermedad, se envía dicha información al ciudadano. Se indicará el lugar propuesto para la realización del test, pudiendo ser incluso en el domicilio del usuario, si así se precisa.
-* Pendiente de evolución. El resultado del test clínico se registra en la ficha de seguimiento del paciente. A partir de ese instante, el personal de la organización deberá realizar un seguimiento del estado de salud del paciente, tratando de obtener información sobre la evolución de su estado de salud.
-* Finalizado. El registro del paciente se finaliza cuando consigue superar la enfermedad tras la realización de uno o varios test clínicos de detección de la enfermedad.
+* **Pendiente del test clínico**. Cuando el personal de la organización sanitaria encuentra una fecha y hora disponibles (cita) para la realización del test clínico de detección de la enfermedad, se envía dicha información al ciudadano. Se indicará el lugar propuesto para la realización del test, pudiendo ser incluso en el domicilio del usuario, si así se precisa.
+* **Pendiente de evolución**. El resultado del test clínico se registra en la ficha de seguimiento del paciente. A partir de ese instante, el personal de la organización deberá realizar un seguimiento del estado de salud del paciente, tratando de obtener información sobre la evolución de su estado de salud.
+* **Finalizado**. El registro del paciente se finaliza cuando consigue superar la enfermedad tras la realización de uno o varios test clínicos de detección de la enfermedad.
 Se pueden realizar búsquedas en el listado a través de los campos que se corresponden con el código del caso, nombre y apellidos del paciente, y la dirección del domicilio.
 
 
