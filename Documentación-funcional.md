@@ -1,7 +1,6 @@
 ## Indice
 
-[1. Descripción general](documentación-funcional#1.-descripción-general)
-
+[1. Descripción general](documentación-funcional#descripción-general)
 [2. Recepción de casos](documentación-funcional#recepción-de-casos)
 [3. Seguimiento de casos](documentación-funcional#seguimiento-de-casos)
 [4. Diseño del triage](documentación-funcional#diseño-del-triage)
