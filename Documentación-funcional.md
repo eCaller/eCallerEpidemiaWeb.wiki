@@ -1,6 +1,6 @@
 ## Indice
 
-[01 Descripción general](documentación-funcional#01-descripción-general)
+[01-Descripción general](documentación-funcional#01-descripción-general)
 
 [2. Recepción de casos](documentación-funcional#2.-recepción-de-casos)
 
@@ -10,7 +10,7 @@
 
 [5. Monitorización de la epidemia](documentación-funcional#5.-monitorización-de-la-epidemia)
 
-## 01. Descripción general
+## 01-Descripción general
 
 La aplicación web es una herramienta utilizada por miembros de la organización sanitaria para centralizar la recolección de los casos sospechosos notificados por los ciudadanos, gestionar y realizar un seguimiento de los casos individuales, y monitorizar la magnitud y el grado de evolución de los brotes epidémicos.
 
