@@ -2,7 +2,7 @@
 
 1. [Descripción general](documentación-funcional#descripción-general)
 2. [Recepción de casos](documentación-funcional#recepción-de-casos)
-3. [Gestión y Seguimiento de casos](documentación-funcional#gestión-y-seguimiento-de-casos)
+3. [Gestión y seguimiento de casos](documentación-funcional#gestión-y-seguimiento-de-casos)
 4. [Diseño del triage](documentación-funcional#diseño-del-triage)
 5. [Monitorización de la epidemia](documentación-funcional#monitorización-de-la-epidemia)
 
@@ -39,23 +39,21 @@ Este último campo adopta una serie de valores en función de la evolución del 
 
 Se pueden realizar búsquedas en el listado a través de los campos que se corresponden con el código del caso, nombre y apellidos del paciente, y la dirección del domicilio.
 
+## Gestión y seguimiento de casos
+
+El personal de la organización sanitaria deberá gestionar cada caso recibido y realizar un seguimiento de los mismos. Para ello, la herramienta permite editar información de los casos sospechosos mediante una ficha diseñada a tal efecto, así como realizar un seguimiento de su estado de evolución a través de los estados definidos en el apartado anterior.
+
+![gestion y seguimiento de casos](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/18-datos_caso.png)
+
+Como se puede comprobar, está constituido por 3 secciones bien diferenciadas:
+
+* Datos del caso.
+* Respuestas del triage.
+* Sistema de información epidemiológica.
+
+En la primera de las secciones, cuyo formulario aparece en la Figura 5-2, aparecen todos los datos de filiación remitidos por el ciudadano desde la app móvil. Además de un campo de texto para anotar las observaciones que el personal de la organización considere oportunas, también se registra el resultado del test clínico de detección de la enfermedad.
 
 
-
-
-
-
-
-## Seguimiento de casos
-
-Desde la aplicación web se facilitará información al usuario para que se someta a la realización de un test clínico de detección de la enfermedad, enviándole una cita para que la prueba sea realizada en su domicilio o en un centro de salud.
-
-Los resultados de las pruebas y el seguimiento del proceso de contagio serán registrados de forma manual en la herramienta tras realizarse un seguimiento del estado de salud del usuario.
-
-La gestión de un caso pasará por diversos estados, atendiendo al grado de evolución de los cuidados brindados al usuario:
-- Pendiente de contactar con el usuario (a la espera de la cita).
-- Pendiente de realización del test clínico (una vez establecida la cita).
-- Pendiente de evolución (una vez realizado el test clínico y resultar positivo).
 
 ## Diseño del triage
 
