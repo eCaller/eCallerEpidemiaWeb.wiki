@@ -8,11 +8,21 @@
 
 ## Descripción general
 
-La aplicación web es una herramienta utilizada por miembros de la organización sanitaria para centralizar la recolección de los casos sospechosos notificados por los ciudadanos, realizar un seguimiento de los casos individuales, y monitorizar la magnitud y el grado de evolución de los brotes epidémicos.
+La aplicación web es una herramienta utilizada por miembros de la organización sanitaria para centralizar la recolección de los casos sospechosos notificados por los ciudadanos, gestionar y realizar un seguimiento de los casos individuales, y monitorizar la magnitud y el grado de evolución de los brotes epidémicos.
 
 ## Recepción de casos
 
 Todos los datos enviados desde la app móvil se almacenan y visualizan en la aplicación web, permitiendo iniciar tanto las actuaciones necesarias para el seguimiento individual del estado de salud de los usuarios, como el conocimiento gradual de la evolución de los distintos brotes epidemiológicos.
+
+
+
+
+
+
+
+
+
+
 
 ## Seguimiento de casos
 
