@@ -2,9 +2,9 @@
 
 1. [Descripción general](documentación-funcional#descripción-general)
 2. [Recepción de casos](documentación-funcional#recepción-de-casos)
-[3. Seguimiento de casos](documentación-funcional#seguimiento-de-casos)
-[4. Diseño del triage](documentación-funcional#diseño-del-triage)
-[5. Monitorización de la epidemia](documentación-funcional#monitorización-de-la-epidemia)
+3. [Seguimiento de casos](documentación-funcional#seguimiento-de-casos)
+4. [Diseño del triage](documentación-funcional#diseño-del-triage)
+5. [Monitorización de la epidemia](documentación-funcional#monitorización-de-la-epidemia)
 
 ## Descripción general
 
