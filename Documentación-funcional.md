@@ -2,19 +2,19 @@
 
 [1-Descripción general](documentación-funcional#1-descripción-general)
 
-[2. Recepción de casos](documentación-funcional#2.-recepción-de-casos)
+[2-Recepción de casos](documentación-funcional#2-recepción-de-casos)
 
-[3. Gestión y seguimiento de casos](documentación-funcional#3.-gestión-y-seguimiento-de-casos)
+[3-Gestión y seguimiento de casos](documentación-funcional#3-gestión-y-seguimiento-de-casos)
 
-[4. Diseño del triage](documentación-funcional#4.-diseño-del-triage)
+[4-Diseño del triage](documentación-funcional#4-diseño-del-triage)
 
-[5. Monitorización de la epidemia](documentación-funcional#5.-monitorización-de-la-epidemia)
+[5-Monitorización de la epidemia](documentación-funcional#5-monitorización-de-la-epidemia)
 
 ## 1-Descripción general
 
 La aplicación web es una herramienta utilizada por miembros de la organización sanitaria para centralizar la recolección de los casos sospechosos notificados por los ciudadanos, gestionar y realizar un seguimiento de los casos individuales, y monitorizar la magnitud y el grado de evolución de los brotes epidémicos.
 
-## 2. Recepción de casos
+## 2-Recepción de casos
 
 Todos los datos enviados desde la app móvil se almacenan y visualizan en la aplicación web, permitiendo iniciar tanto las actuaciones necesarias para el seguimiento individual del estado de salud de los usuarios, como el conocimiento gradual de la evolución de los distintos brotes epidemiológicos.
 
@@ -43,7 +43,7 @@ Este último campo adopta una serie de valores en función de la evolución del 
 
 Se pueden realizar búsquedas en el listado a través de los campos que se corresponden con el código del caso, nombre y apellidos del paciente, y la dirección del domicilio.
 
-## 3. Gestión y seguimiento de casos
+## 3-Gestión y seguimiento de casos
 
 El personal de la organización sanitaria deberá gestionar cada caso recibido y realizar un seguimiento de los mismos. Para ello, la herramienta permite editar información de los casos sospechosos mediante una ficha diseñada a tal efecto, así como realizar un seguimiento de su estado de evolución a través de los estados definidos en el apartado anterior.
 
@@ -59,14 +59,14 @@ En la primera de las secciones, cuyo formulario aparece en la Figura 5-2, aparec
 
 
 
-## 4. Diseño del triage
+## 4-Diseño del triage
 
 Desde la aplicación web se permite el diseño de los protocolos de triage que se utilizan en la app móvil.
 El sistema permite la creación de nuevas versiones de los protocolos de triage y su actualización en la app móvil de los usuarios. Esto permite desarrollar protocolos de detección cada vez más eficaces con el propósito de incrementar el nivel de certeza en la detección de casos positivos.
 
 ![crear_triage](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/crear_triage.png)
 
-## 5. Monitorización de la epidemia
+## 5-Monitorización de la epidemia
 
 El sistema dota a la organización sanitaria de los elementos necesarios para conocer el nivel de evolución de los brotes epidemiológicos por áreas geográficas, facilitando la identificación de zonas de riesgo (áreas donde se ha detectado una mayor concentración de personas que han contraído la enfermedad).
 
