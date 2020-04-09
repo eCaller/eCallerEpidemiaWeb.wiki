@@ -1,14 +1,14 @@
 ## Indice
 
-[1-Descripción general](documentación-funcional#1-descripción-general)
+[1. Descripción general](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.1.-Descripción-general)
 
-[2-Recepción de casos](documentación-funcional#2-recepción-de-casos)
+[2. Recepción de casos](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.2.-Recepción-de-casos)
 
-[3-Gestión y seguimiento de casos](documentación-funcional#3-gestión-y-seguimiento-de-casos)
+[3. Gestión y seguimiento de casos](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.3.-Gestión-y-seguimiento-de-casos)
 
-[4-Diseño del triage](documentación-funcional#4-diseño-del-triage)
+[4. Diseño del triage](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.4.-Diseño-del-triage)
 
-[5-Monitorización de la epidemia](documentación-funcional#5-monitorización-de-la-epidemia)
+[5. Monitorización de la epidemia](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.5.-Monitorización-de-la-epidemia)
 
 ## 1-Descripción general
 
