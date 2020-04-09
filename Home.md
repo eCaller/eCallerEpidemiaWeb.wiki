@@ -1,6 +1,6 @@
-![cabecera_readme](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/cabecera_readme.png)
+![cabecera_readme](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/ecaller-epidemias_gplv3.jpg)
 
-![logo](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/logo.png)
+![logo](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/logo.png)
 
 # Indice de contenidos
 [1. Documentación funcional](Documentación-funcional)
