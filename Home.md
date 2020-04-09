@@ -3,5 +3,5 @@
 ![logo](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/logo.png)
 
 # Indice de contenidos
-1. [Documentación funcional](Documentación-funcional)
-2. [Documentación técnica](Documentación-técnica)
+[1. Documentación funcional](Documentación-funcional)
+[2. Documentación técnica](Documentación-técnica)
