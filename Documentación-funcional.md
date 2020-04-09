@@ -9,4 +9,4 @@
 [1.5. Monitorización de la epidemia](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.5.-Monitorización-de-la-epidemia)
 
 >>
-> ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.1.-Descripción-general)
+> ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.2.-Descripción-general)
