@@ -1,3 +1,5 @@
+> Versión en inglés (en desarrollo)
+
 [1.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.1.-Descripción-general)
 
 [1.2. Recepción de casos](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.2.-Recepción-de-casos)
