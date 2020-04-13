@@ -1,3 +1,5 @@
+> Versión en inglés (en desarrollo)
+
 [2.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.1.-Descripción-general)  
 
 [2.2. Licencia](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.2.-Licencia)  
