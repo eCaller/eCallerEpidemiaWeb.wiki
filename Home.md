@@ -2,7 +2,7 @@
 
 ![logo](https://github.com/eCaller/eCallerEpidemiaWeb/blob/master/docs/img/logo.png)
 
-> Versión en inglés (en desarrollo)
+> [Versión en **inglés**](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/home_en)
 
 # Indice de contenidos
 [1. Documentación funcional](Documentación-funcional)
