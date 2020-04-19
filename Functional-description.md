@@ -1,4 +1,4 @@
-> [Versión en **inglés**](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/Functional-description)
+> [**Spanish** version](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/Documentación-funcional)
 
 [1.1. General description](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.1.-General-description)
 
