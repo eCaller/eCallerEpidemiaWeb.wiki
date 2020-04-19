@@ -4,7 +4,7 @@
 
 [2.2. Licensing](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.2.-Licensing)  
 
-[2.3. Solution arquitecture](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.3.-Solution-arquitecture)  
+[2.3. Solution architecture](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.3.-Solution-architecture)  
 
 [2.4. Mobile app](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.4.-Mobile-app)  
 
