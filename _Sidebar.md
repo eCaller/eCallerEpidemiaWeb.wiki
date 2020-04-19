@@ -1,4 +1,6 @@
 **Idioma: Español**  
+[Índice de contenidos](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/)  
+
 [1. Documentación funcional](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/documentación-funcional)  
 [1.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.1.-Descripción-general)  
 [1.2. Recepción de casos](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.2.-Recepción-de-casos)  
@@ -12,3 +14,20 @@
 [2.4. App móvil](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.4.-App-móvil)  
 [2.5. Aplicación web](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.5.-Aplicación-web)  
 [2.6. Infraestructura para el despliegue](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.6.-Infraestructura-para-el-despliegue)
+
+**Language: English**  
+[Index of contents](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/Home_en)  
+
+[1. Functional description](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/Functional-description)  
+[1.1. General description](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.1.-General-description)  
+[1.2. Receiving cases](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.2.-Receiving-cases)  
+[1.3. Case management and monitoring](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.3.-Case-management-and-monitoring)  
+[1.4. Triage design](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.4.-Triage-design)  
+[1.5. Epidemic monitoring](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/1.5.-Epidemic-monitoring)  
+[2. Technical description](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/Technical-description)  
+[2.1. General description](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.1.-General-description)  
+[2.2. Licensing](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.2.-Licensing)  
+[2.3. Solution architecture](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.3.-Solution-architecture)  
+[2.4. Mobile app](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.4.-Mobile-app)  
+[2.5. Web application](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.5.-Web-application)  
+[2.6. Infrastucture for desployment](https://github.com/eCaller/eCallerEpidemiaWeb/wiki/2.6.-Infrastucture-for-deployment)
